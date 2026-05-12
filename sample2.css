@@ -1,0 +1,51 @@
+*{margin: 0px;
+padding: 0px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+box-sizing: border-box;}
+body{
+    text-align: center;
+    background-image:url(image2.jpg);
+    box-sizing: border-box;
+    
+}
+.navbar{
+    display: flex;
+    background:rosybrown;
+    justify-content: space-between;
+    align-items: center;
+    padding:  15px;
+    font-size: 25px;
+}
+.section{
+    font-size: 20px;
+    padding: 15px;
+    font-weight: bold;
+    color: black;
+
+}
+.project{
+    font-size: 20px;
+    color:black
+    padding: 15px;
+}
+.skills{
+    list-style-type: disc;
+    padding: 20px;
+    justify-content: space-between;
+    display: inline-block;
+    font-size: 20px;
+    color: rgb(33, 24, 74);
+}
+.inputbox{
+    border-radius: 15px red;
+    padding: 8px 15px;
+    background: transparent;
+     color:blue;
+     border-color: brown;
+     cursor: pointer;
+}
+
+
+    
+
+

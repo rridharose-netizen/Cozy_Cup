@@ -1,0 +1,114 @@
+
+/* Navbar */
+
+nav{
+    background:brown;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    color:white;
+    font-size:30px;
+    text-align: center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:black;
+}
+
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+.menu-container{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding:40px;
+}
+
+h1{
+    color:#ff6600;
+    margin-bottom:30px;
+    text-align: center;
+}
+
+.menu-item{
+    background:white;
+    padding:20px;
+    margin:15px auto;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.menu-item h2{
+    margin:0;
+    color:#333;
+}
+
+.menu-item p{
+    color:#ff0000;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Food menu images small size */
+.food-card img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Center the food cards */
+.menu-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food-card{
+    text-align: center;
+}
+/* Food Image Animation */
+
+.food-card img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+/* Hover Animation */
+.food-card img:hover{
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
